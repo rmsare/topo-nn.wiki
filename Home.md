@@ -1,0 +1,1 @@
+Notes and TODO for topo-nn project
