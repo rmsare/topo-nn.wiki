@@ -5,7 +5,8 @@
 ## TODO: experiment
 1. Plot predicted labels on landscape
 2. Downsample testing data, re-predict
-3. Plot predicted labels on landscape, compare classification rate as fn of resolution
+3. Plot predicted labels on landscape
+4. Compare classification rates, etc. as function of resolution
 
 ## TODO: network related
 - [ ] Try ResNet?
