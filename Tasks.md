@@ -11,7 +11,7 @@
 ## TODO: network related
 - [ ] Try ResNet?
 - [ ] Other architectures?
-
+- [ ] Extract weights and cluster (as in GeoVisual Search [[1]](https://medium.com/descartestech/geovisual-search-using-computer-vision-to-explore-the-earth-275d970c60cf))
 ## TODO: misc
 - [ ] Generate more training images
 - [ ] Use additional data -- slope, curvature, satellite imagery...
