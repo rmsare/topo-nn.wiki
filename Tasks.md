@@ -15,3 +15,4 @@
 ## TODO: misc
 - [ ] Generate more training images
 - [ ] Use additional data -- slope, curvature, satellite imagery...
+- [ ] Create batch script to evaluate/classify multiple images [done]
